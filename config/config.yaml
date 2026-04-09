@@ -7,23 +7,23 @@ server:
 
 remote_server:
   json_file: "E:/GoProject/ModExcel/serverList.json"
-  username: "root"
-  password: "ztgame@123"
-  port: "22"
+  username: ""
+  password: ""
+  port: ""
   retry: 2
 excel:
   root_path: "E:/svnTest/config/Excel"
   temp_path: "temp"
   remote_path: "E:/svnTest/config/Excel"
-  byte_exe_path: "./gexcel.exe"
+  byte_exe_path: ""
 
 mongo:
-  host: 127.0.0.1
-  port: 27017
+  host: 
+  port: 
   excel_db: excel_editor
   excel_header_db: excel_header
-  user: "admin"
-  password: "root!123"
+  user: ""
+  password: ""
 
 log:
   # 日志文件名字
@@ -40,8 +40,8 @@ log:
   min_level: info
 
 svn:
-  user: "zhoumengdong"
-  password: "!QAZ2wsx3edc"
+  user: ""
+  password: ""
 
 gin:
-  run_mode: "release"
+  run_mode: "debug"
