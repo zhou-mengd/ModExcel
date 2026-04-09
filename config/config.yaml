@@ -1,0 +1,47 @@
+server:
+  # 端口
+  port: 8081
+  # 任务队列长度
+  queue_size: 10
+  goroutines: 5
+
+remote_server:
+  json_file: "E:/GoProject/ModExcel/serverList.json"
+  username: "root"
+  password: "ztgame@123"
+  port: "22"
+  retry: 2
+excel:
+  root_path: "E:/svnTest/config/Excel"
+  temp_path: "temp"
+  remote_path: "E:/svnTest/config/Excel"
+  byte_exe_path: "./gexcel.exe"
+
+mongo:
+  host: 127.0.0.1
+  port: 27017
+  excel_db: excel_editor
+  excel_header_db: excel_header
+  user: "admin"
+  password: "root!123"
+
+log:
+  # 日志文件名字
+  file_name: "./app.log"
+  # 单文件最大 MB
+  max_size: 50
+  # 最多保留日志文件数量
+  max_backups: 5
+  # 最多保留天数
+  max_age: 7
+  # 是否压缩
+  compress: true
+  # 日志等级
+  min_level: info
+
+svn:
+  user: "zhoumengdong"
+  password: "!QAZ2wsx3edc"
+
+gin:
+  run_mode: "release"
